@@ -1,0 +1,11 @@
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\bin\Debug\net10.0\MonitoringTool.Core.deps.json
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\bin\Debug\net10.0\MonitoringTool.Core.dll
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\bin\Debug\net10.0\MonitoringTool.Core.pdb
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.AssemblyInfoInputs.cache
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.AssemblyInfo.cs
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.csproj.CoreCompileInputs.cache
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.dll
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\refint\MonitoringTool.Core.dll
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\MonitoringTool.Core.pdb
+C:\Users\moham\Downloads\MonitoringTool\src\MonitoringTool.Core\obj\Debug\net10.0\ref\MonitoringTool.Core.dll
